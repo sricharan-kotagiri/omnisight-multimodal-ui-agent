@@ -5,3 +5,6 @@ lxml
 fastapi
 uvicorn[standard]
 playwright
+pillow
+httpx
+PyGithub

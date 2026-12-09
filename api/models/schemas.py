@@ -16,3 +16,12 @@ class RecoveryResponse(BaseModel):
     old_locator: str
     new_locator: str | None = None
     browser_validation: dict | None = None
+
+
+class BuildEvent(BaseModel):
+    commit: str = Field(min_length=1)
+    shop_url: str = Field(min_length=1)
+
+
+class ReviewDecision(BaseModel):
+    decision: str = Field(pattern="^(approve|reject)$")

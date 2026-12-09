@@ -220,3 +220,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OmniSight run artifacts and the approval dashboard
+runs/
+dashboard/node_modules/
+dashboard/dist/

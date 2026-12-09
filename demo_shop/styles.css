@@ -1,0 +1,62 @@
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1c2430;
+  background: #f4f1ea;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+a {
+  color: #0f6f6a;
+}
+
+.product,
+.cart-line,
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 24px 0;
+  padding: 16px;
+  background: #fff;
+}
+
+.price-label,
+.price-value {
+  position: static;
+}
+
+.checkout-submit {
+  display: inline-block;
+  margin: 16px 0 0;
+  padding: 12px 18px;
+  border: 0;
+  background: #0f6f6a;
+  color: #fff;
+  font: inherit;
+}
+
+/* OMNISIGHT_FIX_START */
+@media (max-width: 640px) {
+  .price-row {
+    position: relative;
+    height: 1.5rem;
+  }
+
+  .price-label,
+  .price-value {
+    position: absolute;
+    left: 0;
+    top: 0;
+  }
+
+  .checkout-submit {
+    margin-left: 460px;
+  }
+}
+/* OMNISIGHT_FIX_END */
